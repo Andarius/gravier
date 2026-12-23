@@ -30,7 +30,7 @@ dev = [
     "ruff>=0.17.8",
 ]
 bump = [
-    "commitizen>=4.20.2",
+    "commitizen>=4.20.5",
 ]
 
 [tool.commitizen]
